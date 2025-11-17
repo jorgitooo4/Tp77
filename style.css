@@ -1,0 +1,71 @@
+
+body {
+  background: #b68447;
+}
+h1 {
+  color: #222;
+}
+
+.list-group-item {
+  background: #f4f1eb;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-info,
+.btn-success {
+  background-color: #666;
+  border: none;
+}
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-info:hover,
+.btn-success:hover {
+  background-color: #555;
+}
+body {
+  background: #b68447;
+}
+h1 {
+  color: #222;
+}
+
+
+.btn-primary {
+  background-color: #666666;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #666666;
+}
+
+.btn-secondary {
+  background-color: #666666;
+  border: none;
+}
+
+.btn-secondary:hover {
+  background-color: #666666;
+}
+
+.btn-info {
+  background-color: #666666;
+  border: none;
+}
+
+.btn-info:hover {
+  background-color: #666666;
+}
+
+.btn-success {
+  background-color: #666666;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #666666;
+}
+.list-group-item {
+  background: #f4f1eb;
+}
